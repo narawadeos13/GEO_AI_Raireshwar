@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="raireshwar_target_layer" id="raireshwar_target_layer">
+	<SimpleField name="finding_id" type="string"></SimpleField>
+	<SimpleField name="note" type="string"></SimpleField>
+</Schema>
+<Folder><name>raireshwar_target_layer</name>
+  <Placemark id="raireshwar_target_layer.1">
+	<ExtendedData><SchemaData schemaUrl="#raireshwar_target_layer">
+		<SimpleData name="finding_id">P001</SimpleData>
+		<SimpleData name="note">seasonal pond or water</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>73.7398059020216,18.0553158099308</coordinates></Point>
+  </Placemark>
+  <Placemark id="raireshwar_target_layer.2">
+	<ExtendedData><SchemaData schemaUrl="#raireshwar_target_layer">
+		<SimpleData name="finding_id">P002</SimpleData>
+		<SimpleData name="note">unidentified square feature</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>73.714208096812,18.0514307495164</coordinates></Point>
+  </Placemark>
+  <Placemark id="raireshwar_target_layer.3">
+	<ExtendedData><SchemaData schemaUrl="#raireshwar_target_layer">
+		<SimpleData name="finding_id">P003</SimpleData>
+		<SimpleData name="note">central Agricultural Encroament</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>73.7218225713757,18.0472629487475</coordinates></Point>
+  </Placemark>
+  <Placemark id="raireshwar_target_layer.4">
+	<ExtendedData><SchemaData schemaUrl="#raireshwar_target_layer">
+		<SimpleData name="finding_id">P004</SimpleData>
+		<SimpleData name="note">multi colour soil patches</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>73.714783028741,18.0536157882757</coordinates></Point>
+  </Placemark>
+  <Placemark id="raireshwar_target_layer.5">
+	<ExtendedData><SchemaData schemaUrl="#raireshwar_target_layer">
+		<SimpleData name="finding_id">P006</SimpleData>
+		<SimpleData name="note">South side route</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>73.7268520785194,18.0376169265585</coordinates></Point>
+  </Placemark>
+  <Placemark id="raireshwar_target_layer.6">
+	<ExtendedData><SchemaData schemaUrl="#raireshwar_target_layer">
+		<SimpleData name="finding_id">P005</SimpleData>
+		<SimpleData name="note">East side Monsoon Vegetation Strip</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>73.7531697122391,18.052699575551</coordinates></Point>
+  </Placemark>
+  <Placemark id="raireshwar_target_layer.7">
+	<ExtendedData><SchemaData schemaUrl="#raireshwar_target_layer">
+		<SimpleData name="finding_id">P007</SimpleData>
+		<SimpleData name="note">likely agriculture</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>73.7006017897666,18.0520709309682</coordinates></Point>
+  </Placemark>
+  <Placemark id="raireshwar_target_layer.8">
+	<ExtendedData><SchemaData schemaUrl="#raireshwar_target_layer">
+		<SimpleData name="finding_id">P008</SimpleData>
+		<SimpleData name="note">water tank</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>73.6935135406185,18.0308169765411</coordinates></Point>
+  </Placemark>
+  <Placemark id="raireshwar_target_layer.9">
+	<ExtendedData><SchemaData schemaUrl="#raireshwar_target_layer">
+		<SimpleData name="finding_id">P009</SimpleData>
+		<SimpleData name="note">river start point</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>73.6414339744314,18.025908993365</coordinates></Point>
+  </Placemark>
+  <Placemark id="raireshwar_target_layer.10">
+	<ExtendedData><SchemaData schemaUrl="#raireshwar_target_layer">
+		<SimpleData name="finding_id">P010</SimpleData>
+		<SimpleData name="note">raireshwar lake</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>73.7240662990297,18.0434883797418</coordinates></Point>
+  </Placemark>
+  <Placemark id="raireshwar_target_layer.11">
+	<ExtendedData><SchemaData schemaUrl="#raireshwar_target_layer">
+		<SimpleData name="finding_id">P011</SimpleData>
+		<SimpleData name="note">raireshwar temple</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>73.7206244816352,18.0463942398505</coordinates></Point>
+  </Placemark>
+</Folder>
+</Document></kml>
