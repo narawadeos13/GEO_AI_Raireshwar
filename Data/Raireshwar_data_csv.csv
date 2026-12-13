@@ -1,21 +1,21 @@
-Fort_code,Point_ID,Time,Lat,Long,Category,Sub_category,Description,Condition,Source,Confidance,Verified,Photo,Notes
-RAI,P001,8:28,18.0413,73.72635,STR,Stairs,A old carved stairs,Poor,Field,High,Yes,RAI001.jpg,Supporting metal stairs in side
-RAI,P002,8:34,18.0413,73.72635,BIO,Mammal,Kondhana rat habitat,Fair,Field,High,Yes,RAI002.jpg,we need the rat image 
-RAI,P003,8:50,18.04334,73.72367,WAT,Seasonal_lake,Raireshwar Lake it is biggest lake on the platue,Fair,Field,High,Yes,RAI003.jpg,it dry at the end of january
-RAI,P004,8:55,18.04447,73.72156,TRL,Camping point,A beautiful camping point,Good,Field,High,Yes,RAI004.jpg,it is chargeable by locals
-RAI,P005,9:01,18.04548,73.72024,WAT,Permanat_tank,Gomukh kund is main source of water in raireshwar,Good,Field,High,Yes,RAI005.jpg,it is not seasonal tank
-RAI,P006,9:02,18.04548,73.72024,BIO,Reptille,Snake,Unknown,Field,High,Yes,RAI006.jpg,It is black and yellow striped snake
-RAI,P007,9:05,18.04583,73.72025,STR,Wall,Stone wall,Fair,Field,High,Yes,RAI007.jpg,It is structured stone wall
-RAI,P008,9:12,18.04624,73.72052,STR,Temple,Raireshwar Tample,Good,Field,High,Yes,RAI008.jpg,It is well restored conserved place
-RAI,P009,9:15,18.0464,73.72095,STR,Statue,Shivaji Maharaj Statue,Good,Field,High,Yes,RAI009.jpg,It was constructed in early 2022
-RAI,P010,9:29,18.04797,73.7163,WAT,Stream ,Dead stream,Fair,Field,High,Yes,RAI010.jpg,It must be a seasonal stream
-RAI,P011,9:43,18.04825,73.70992,GEO,Soil,7 Soil colours,Fair,Field,High,Yes,RAI011.jpg,7 soil colours at 1 point
-RAI,P012,9:49,18.04816,73.71073,GEO,Peak,Peak of platue,Fair,Field,High,Yes,RAI012.jpg,It was the peak of platue
-RAI,P013,10:15,18.04582,73.71895,SET,Houses,Local Houses,Good,Field,High,Yes,RAI013.jpg,Lingayat Religon houses
-RAI,P014,10:28,18.04334,73.72367,VEG,Trees,2 Types of trees,Fair,Field,High,Yes,RAI014.jpg,Mainly 2 types of trees holding all vegetation 
-RAI,P015,NA,18.05531,73.7398,WAT,Ponds,7 Seasonal ponds,Fair,Satellite,High,Yes,NA,this ponds only holds water in monsoon
-RAI,P016,NA,18.03761,73.72685,TRL,Trail,a south side route for dhom village,Good,Field,High,Yes,NA,it is route for nearest village and it is main transport route for it
-RAI,P017,NA,18.04726,73.72182,AGR,Fields,central Agricultural Encroamen,Good,Field,High,Yes,NA,square shaped farms
-RAI,P018,NA,18.03634,73.64835,GEO,END,End of Platue(Nakhind),Unknown,Satellite,High,No,NA,end of the Platue 
-RAI,P019,NA,18.05207,73.7006,SET,Houses,Some local houses and  temple found,Good,Satellite,High,No,NA,houses and farms found and ganesh temple is main attraction
-RAI,P020,NA,18.02808,73.6609,GEO,Valley,Local name as Ramyacha Dara,Unknown,Satellite,High,No,NA,a stif valley with paranoma view of shyadari
+Fort_code,Point_ID,Time,Lat,Long,Category,Sub_category,Description,Condition,Source,Confidance,Verified,Photo
+RAI,P001,8:28,18.0413,73.72635,STR,Stairs,A old carved stairs,Poor,Field,High,Yes,RAI001.jpg
+RAI,P002,8:34,18.0413,73.72635,BIO,Mammal,Kondhana rat habitat,Fair,Field,High,Yes,RAI002.jpg
+RAI,P003,8:50,18.04334,73.72367,WAT,Seasonal_lake,Raireshwar Lake it is biggest lake on the platue,Fair,Field,High,Yes,RAI003.jpg
+RAI,P004,8:55,18.04447,73.72156,TRL,Camping point,A beautiful camping point,Good,Field,High,Yes,RAI004.jpg
+RAI,P005,9:01,18.04548,73.72024,WAT,Permanat_tank,Gomukh kund is main source of water in raireshwar,Good,Field,High,Yes,RAI005.jpg
+RAI,P006,9:02,18.04548,73.72024,BIO,Reptille,Snake,Unknown,Field,High,Yes,RAI006.jpg
+RAI,P007,9:05,18.04583,73.72025,STR,Wall,Stone wall,Fair,Field,High,Yes,RAI007.jpg
+RAI,P008,9:12,18.04624,73.72052,STR,Temple,Raireshwar Tample,Good,Field,High,Yes,RAI008.jpg
+RAI,P009,9:15,18.0464,73.72095,STR,Statue,Shivaji Maharaj Statue,Good,Field,High,Yes,RAI009.jpg
+RAI,P010,9:29,18.04797,73.7163,WAT,Stream ,Dead stream,Fair,Field,High,Yes,RAI010.jpg
+RAI,P011,9:43,18.04825,73.70992,GEO,Soil,7 Soil colours,Fair,Field,High,Yes,RAI011.jpg
+RAI,P012,9:49,18.04816,73.71073,GEO,Peak,Peak of platue,Fair,Field,High,Yes,RAI012.jpg
+RAI,P013,10:15,18.04582,73.71895,SET,Houses,Local Houses,Good,Field,High,Yes,RAI013.jpg
+RAI,P014,10:28,18.04334,73.72367,VEG,Trees,2 Types of trees,Fair,Field,High,Yes,RAI014.jpg
+RAI,P015,NA,18.05531,73.7398,WAT,Ponds,7 Seasonal ponds,Fair,Satellite,High,Yes,NA
+RAI,P016,NA,18.03761,73.72685,TRL,Trail,a south side route for dhom village,Good,Field,High,Yes,NA
+RAI,P017,NA,18.04726,73.72182,AGR,Fields,central Agricultural Encroamen,Good,Field,High,Yes,NA
+RAI,P018,NA,18.03634,73.64835,GEO,END,End of Platue(Nakhind),Unknown,Satellite,High,No,NA
+RAI,P019,NA,18.05207,73.7006,SET,Houses,Some local houses and  temple found,Good,Satellite,High,No,NA
+RAI,P020,NA,18.02808,73.6609,GEO,Valley,Local name as Ramyacha Dara,Unknown,Satellite,High,No,NA
