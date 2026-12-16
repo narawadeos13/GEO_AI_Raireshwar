@@ -1,4 +1,4 @@
-# Raireshwar Plateau: Satellite-First Field Study
+# ⛰️Raireshwar Plateau: Satellite-First Field Study
 
 Seasonal Sentinel-2 analysis of Raireshwar Plateau (Bhor, Pune district), followed by a field visit that confirmed some satellite readings and corrected others.
 
