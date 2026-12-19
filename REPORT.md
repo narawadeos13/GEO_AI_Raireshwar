@@ -1,210 +1,183 @@
-# Raireshwar Plateau: Satellite-First Ecosystem Study with Field Verification
+# Raireshwar Plateau: Satellite Analysis and Field Verification
 
-**Author:** Om Narawade, BSc Data Science, SPPU Pune
-**Status:** Pilot study. First field visit complete (27 June 2026). Monsoon revisit planned.
-**Part of:** Sahyadri Ecosystem Research
-**Code:** [`Raireshwar_study_notebook.ipynb`](Raireshwar_study_notebook.ipynb) · **Data:** [`data/Raireshwar_data.csv`](data/Raireshwar_data.csv)
+**Author:** Om Narawade  
+**Programme:** BSc Data Science, Savitribai Phule Pune University  
+**Study area:** Raireshwar Plateau, Bhor taluka, Pune district, Maharashtra  
+**Field visit:** 27 June 2026  
+**Status:** Exploratory pilot study; further field verification required
 
----
+## 1. Executive summary
 
-## 1. Summary
+This study examines how seasonal satellite imagery can support the interpretation of landscape, water, vegetation and human-use features at Raireshwar Plateau. The work began with a satellite-led reconnaissance, followed by a field visit intended to test the interpretations made before travelling to the site.
 
-Before visiting Raireshwar Plateau (Bhor taluka, Pune district), I analysed Sentinel-2 imagery and wrote down 11 hypotheses about what was on the plateau: water bodies, land use, soil, vegetation and a possible historic route. I then visited the site, logged 14 GPS-tagged field points, and later added 6 more points (see section 4). Seasonal NDVI and NDWI were measured at the points in a Google Earth Engine notebook.
+Eleven pre-visit hypotheses were recorded. The current assessment classifies four as confirmed, two as revised, one as not supported, one as unresolved, and three as partly verified or not tested. These categories describe the present state of evidence, not statistical validation.
 
-Outcome of the 11 pre-visit hypotheses (section 5):
+The field visit produced 14 GPS-tagged observations. Six additional locations were later added from satellite interpretation or other notes, giving a working dataset of 20 points. The distinction matters: the six later points do not have the same level of field verification as the 14 observations recorded during the visit.
 
-- **Confirmed:** 4 (seasonal water, west square features, multi-colour soil, settlement)
-- **Revised by field evidence:** 2 (east vegetation strip, south "route")
-- **Not supported:** 1 (Machi boundary signature)
-- **Unresolved:** 1 (central geometric patterns: my own records disagree, see 6.2)
-- **Partly verified or not tested:** 3
+A central lesson is that satellite patterns are useful for directing investigation, but they do not identify the cause of a pattern by themselves. Field observations and local accounts changed or qualified several initial interpretations.
 
-The satellite pointed to places worth visiting, but it misread several of them. Not every hypothesis survived the visit, and that is the reason for checking.
+## 2. Objectives
 
----
+1. Compare Sentinel-2 imagery across seasonal conditions.
+2. Identify landscape features that warrant field investigation.
+3. Record hypotheses before field verification.
+4. document GPS-tagged observations and local context.
+5. Compare field observations with seasonal NDVI and NDWI measurements.
+6. Record uncertainty and identify the additional evidence needed.
 
-## 2. Study area
+## 3. Study area and spatial scope
 
-Raireshwar is an elevated basalt plateau in the northern Western Ghats, near Bhor, about 85 km from Pune. It is not a typical trekking fort: there is an active settlement, a temple, and a seasonal lake on the plateau.
+Raireshwar is a basalt plateau in the northern Western Ghats near Bhor, Pune district. The study uses a working analysis area derived from the study points: the convex hull of all 20 points with a 300 m buffer, reported as approximately 21.14 km². A smaller field-observation area was defined from field-source points with a 200 m buffer, reported as approximately 1.79 km².
 
-| | |
+These are analytical working extents, not official administrative, ecological or geomorphological boundaries of Raireshwar Plateau. They include terrain beyond the plateau top.
+
+The report previously included an elevation range and mean derived from SRTM. Those figures are not retained here as verified results because the current notebook header contains them as typed values rather than a reproducible calculation.
+
+## 4. Data and methods
+
+### 4.1 Exploratory imagery review
+
+Sentinel-2 Level-2A imagery (tile T43QCA, 10 m bands) was visually compared in QGIS. The report records scenes from 30 October 2024 and 3 May 2025, as well as a January 2025 winter scene. The exact January acquisition date should be added to the project records if it is available.
+
+This stage was exploratory. Visual patterns were used to formulate hypotheses, not treated as confirmed land-cover classifications.
+
+### 4.2 Quantitative seasonal analysis
+
+The analysis notebook uses the Google Earth Engine collection:
+
+`COPERNICUS/S2_SR_HARMONIZED`
+
+| Parameter | Description |
 |---|---|
-| Analysis-area centroid | 18.04157° N, 73.69602° E |
-| Analysis area | 21.14 km² (see 3.3 for how this was defined) |
-| Field-checked area | 1.79 km² |
-| Elevation range (SRTM) | 754 m to 1425 m, mean 1164.4 m  **[ADD the code that computes this, see note below]** |
+| Post-monsoon window | 1 October–30 November 2024 |
+| Dry-season window | 1 April–30 May 2025 |
+| Composite | Median |
+| Cloud/shadow screening | Scene Classification Layer (SCL) classes 3, 8, 9, 10 and 11 removed |
+| Sampling scale | 10 m |
+| Point measurements | Mean index value sampled at each point |
+| Spectral curves | 20 m buffer, as documented in the notebook |
 
-> The elevation figures are currently typed into the notebook header and are not computed by any code cell. Either add a short SRTM cell or remove the numbers.
+The notebook quantifies two seasonal composites. The January scene belongs to the earlier QGIS visual review and is not a third quantified seasonal composite.
 
----
+Indices:
 
-## 3. Data and methods
+```text
+NDVI = (B8 - B4) / (B8 + B4)
+NDWI = (B3 - B8) / (B3 + B8)
+```
 
-### 3.1 Exploratory satellite analysis (QGIS)
+NDVI is used here as a spectral indicator related to vegetation greenness. NDWI is used as a water-related spectral indicator. Neither index alone establishes the identity, permanence, ecological condition or cause of a feature.
 
-Sentinel-2 L2A, tile T43QCA, 10 m. Three scenes were compared visually as NDVI maps: 30 Oct 2024 (post-monsoon), **[ADD exact date]** Jan 2025 (winter), and 3 May 2025 (pre-monsoon). This is where the pre-visit hypotheses came from.
+### 4.3 Field survey
 
-### 3.2 Quantitative analysis (Google Earth Engine notebook)
+The field visit took place on 27 June 2026. Fourteen locations (P001–P014) were recorded using a phone GPS/camera, SW Maps and field notes. The study also incorporates conversations with residents.
 
-| Item | Detail |
-|---|---|
-| Collection | `COPERNICUS/S2_SR_HARMONIZED` |
-| Cloud mask | Scene Classification (SCL) classes 3, 8, 9, 10, 11 removed (cloud shadow, clouds, thin cirrus, snow/ice) |
-| Composites | Median. **Post-monsoon:** 1 Oct to 30 Nov 2024. **Dry season:** 1 Apr to 30 May 2025 |
-| NDVI | (B8 − B4) / (B8 + B4) |
-| NDWI | (B3 − B8) / (B3 + B8) |
-| Sampling | Mean value at each point, 10 m scale. Spectral curves use a 20 m buffer. |
+Six further points (P015–P020) were added later. Their sources and verification status differ. They should not be described collectively as 20 field-verified points.
 
-The notebook quantifies two seasons. The January scene was used only in the QGIS stage.
+## 5. Hypotheses and current assessment
 
-### 3.3 Analysis area
+| ID | Initial interpretation | Current evidence and assessment |
+|---|---|---|
+| F001 | Seasonal water on the north-east side | Residents described seven seasonal ponds. A satellite-selected sample point has a strong post-monsoon NDWI signal that is close to zero in the dry-season composite. Supports seasonal water at the sampled location; the seven ponds were not individually surveyed. |
+| F002 | Square features in the west | Field notes describe square and circular features as associated with seasonal ponds. Confirm the exact feature descriptions against photographs and notes before making a more specific classification. |
+| F003 | Central geometric patterns are farmland | Unresolved. The field notebook and point dataset contain conflicting descriptions: erosion-control structures versus agricultural fields. No conclusion is presented. |
+| F004 | Multi-colour soil patches | Seven soil colours were recorded at one field location. This is a field observation, not a laboratory soil classification. |
+| F005 | Low-vegetation strip on the east | Revised as a natural terrain feature: a horizontal surface meeting a slope, reportedly connected towards the base of Kenjalgad. |
+| F006 | Bare line on the south is an old route | Revised. Field notes describe a route serving the nearby village; no heritage-route claim is made. |
+| F007 | Micro-vegetation on bare basalt | Not adequately surveyed. Field notes mention two dominant tree types and a possible dominant shrub, but the plant identification and distribution require verification. |
+| F008 | NDVI transition marks a historic Machi boundary | Not supported by the field observations. No continuous fort wall was recorded; the plateau edge was interpreted as a natural basalt escarpment. |
+| F009 | Settlement on the plateau | Houses and an active local settlement were recorded during the visit. Community descriptions should be attributed to the field notes/local conversations rather than inferred from imagery. |
+| F010 | River origin on the west edge | Partly verified: a river was photographed, but its source was not GPS-marked. |
+| F011 | Plateau forms a district boundary | Not tested. This remains an unverified statement and should not be repeated as a finding. |
 
-The analysis area is the **convex hull of all 20 points plus a 300 m buffer** (21.14 km²). The field-checked area is the hull of the field-source points plus 200 m (1.79 km²). This is a working boundary for analysis, not a mapped plateau boundary, and it includes slopes below the plateau edge.
+## 6. Selected satellite measurements
 
-### 3.4 Field survey
+The following values are sampled at individual points from the two seasonal composites. They are not area-wide statistics.
 
-| Item | Detail |
-|---|---|
-| Date | 27 June 2026 |
-| Points logged on site | 14 (P001 to P014), each with time, coordinates, photo and note |
-| Tools | Phone GPS and camera, SW Maps, field notebook |
-| Local input | Conversations with villagers on the plateau |
-| Not reached | Several planned targets (Pandav caves, exact river origin) |
+| Point | Description | NDVI post-monsoon | NDVI dry season | NDWI post-monsoon | NDWI dry season |
+|---|---|---:|---:|---:|---:|
+| P003 | Raireshwar Lake | 0.302 | 0.109 | -0.426 | -0.291 |
+| P008 | Temple location | 0.286 | 0.183 | -0.355 | -0.319 |
+| P011 | Soil observation | 0.516 | 0.239 | -0.560 | -0.392 |
+| P015 | Reported seasonal ponds | -0.553 | -0.041 | 0.568 | 0.001 |
 
-Category codes: STR structure, BIO wildlife, WAT water, TRL trail, GEO geology/soil, SET settlement, VEG vegetation, AGR agriculture.
+### 6.1 Seasonal ponds (P015)
 
----
+The sampled location has a positive NDWI value in the post-monsoon composite and a value close to zero in the dry-season composite. This is consistent with a seasonal water signal at that location.
 
-## 4. Point dataset (20 points)
+However, P015 was selected from satellite interpretation and the reported count of seven comes from local accounts. The ponds were not individually mapped and surveyed. This is therefore a consistency check, not independent confirmation of all seven ponds.
 
-| ID | Cat. | Record | Source | Verified |
-|---|---|---|---|---|
-| P001 | STR | Old carved stairs, poor condition, metal stairs added alongside | Field | Yes |
-| P002 | BIO | Probable Kondana rat habitat (burrow), see 7.4 | Field | Yes |
-| P003 | WAT | Raireshwar Lake, largest on the plateau; dries by end of January | Field | Yes |
-| P004 | TRL | Camping point run by locals (chargeable) | Field | Yes |
-| P005 | WAT | Gomukh kund, main water source, **not seasonal** | Field | Yes |
-| P006 | BIO | Snake, black and yellow striped | Field | Yes |
-| P007 | STR | Structured stone wall | Field | Yes |
-| P008 | STR | Raireshwar temple, well restored | Field | Yes |
-| P009 | STR | Shivaji Maharaj statue, built early 2022 | Field | Yes |
-| P010 | WAT | Dead stream, probably seasonal | Field | Yes |
-| P011 | GEO | Seven soil colours at one point | Field | Yes |
-| P012 | GEO | Peak of the plateau | Field | Yes |
-| P013 | SET | Houses, Lingayat community | Field | Yes |
-| P014 | VEG | Two tree types hold most of the vegetation | Field | Yes |
-| P015 | WAT | 7 seasonal ponds (hold water only in monsoon) | Satellite location, villager count | **[FIX, see below]** |
-| P016 | TRL | South-side route serving the nearby village, its main transport route | Field | Yes |
-| P017 | AGR | Central area, square-shaped fields | Field | **[CONFLICT, see 6.2]** |
-| P018 | GEO | End of plateau (Nakhind) | Satellite | No |
-| P019 | SET | Houses, farms and a Ganesh temple | Satellite | No |
-| P020 | GEO | Steep valley, local name "Ramyacha Dara" | Satellite | No |
+### 6.2 Raireshwar Lake (P003)
 
-**Notes on data quality:**
+The sampled pixel has negative NDWI values in both seasonal composites. These point-level values do not demonstrate that the lake dries by the end of January. The seasonal drying description comes from field notes and local accounts.
 
-1. Earlier coordinate outliers (P001, P005, P010, P014) have been corrected. All 20 points now lie within about 5 km of the centroid.
-2. Three pairs share identical coordinates: P001/P002 (stairs and burrow), P005/P006 (tank and snake), P003/P014 (lake and trees). The first two make sense on site. **Confirm P014 is really at the lake.**
-3. **P015** is recorded as Source = Satellite but Verified = Yes, with no photo. The ponds were located on satellite and counted by villagers, so "Partly verified" describes it better.
-4. **P016 and P017** are Source = Field but have no time and no photo. State how they were observed, or change the source.
-5. The column header `Confidance` and several descriptions (`Tample`, `Reptille`, `platue`, `Religon`) contain typos. P002's note ("we need the rat image") is a to-do and should be removed before publishing.
+A single 10 m pixel may not represent the entire lake, particularly where the sample falls on a shallow, vegetated or mixed shoreline. A stronger test would delineate the lake polygon and compare water extent across multiple dates, including January or February.
 
----
+### 6.3 Vegetation-related values
 
-## 5. Pre-visit hypotheses vs outcome
-
-| ID | Pre-visit reading | Outcome | Status |
-|---|---|---|---|
-| F001 | Seasonal water body on the NE side | Villagers described 7 seasonal ponds on the east side. P015 shows strong water signal post-monsoon (NDWI +0.568) and none in the dry season (+0.001). The ponds were not individually surveyed. | Confirmed |
-| F002 | Unidentified square feature in the west | Square and circular patches are mostly seasonal ponds (field notes) | Confirmed in kind |
-| F003 | Central geometric patterns = farmland | **My records conflict** (see 6.2) | Unresolved |
-| F004 | Multi-colour soil patches | Seven soil colours at one point (P011) | Confirmed |
-| F005 | Long low-vegetation strip on the east | A horizontal plane meeting a direct slope, connected to the base of Kenjalgad. Natural terrain. | Revised |
-| F006 | Permanently bare south line read as an old route | A route serving the nearby village (P016), used as its main transport route. Not a heritage route. | Revised |
-| F007 | Micro-vegetation on bare basalt | Not surveyed. Notes record two dominant tree types and a probable dominant shrub (Karvel). | Not tested |
-| F008 | NDVI transition = historic Machi boundary | No continuous fort wall seen. Plateau edge is a natural basalt escarpment. One stone wall segment (P007). | Not supported |
-| F009 | Settlement on the plateau | Lingayat/Jangam houses (P013) | Confirmed |
-| F010 | River origin on the west edge | River photographed. Origin not GPS-marked. | Partial |
-| F011 | Plateau forms a district boundary | Stated by me, not checked | Not tested |
-
----
-
-## 6. Satellite measurements at the points
-
-Values from the notebook (post-monsoon composite = Oct to Nov 2024, dry-season composite = Apr to May 2025).
-
-| Point | What it is | NDVI post | NDVI dry | NDWI post | NDWI dry |
-|---|---|---|---|---|---|
-| P003 | Lake | 0.302 | 0.109 | −0.426 | −0.291 |
-| P008 | Temple | 0.286 | 0.183 | n/a | n/a |
-| P011 | Seven soils | 0.516 | 0.239 | n/a | n/a |
-| P015 | Seven ponds | −0.551 | −0.040 | +0.568 | +0.001 |
-
-*(P015 NDVI values are from the notebook text; confirm against `Raireshwar_seasonal_metrics.csv`.)*
-
-### 6.1 What these numbers show and do not show
-
-- **P015 (ponds):** a strong open-water signal after the monsoon that disappears in the dry season, consistent with monsoon-only ponds. This is a consistency check, not independent proof, because the point was chosen from the satellite imagery in the first place. The count of seven comes from villagers.
-- **P003 (lake):** neither composite shows open water at the sampled pixel. NDWI is negative in both seasons and post-monsoon NDVI is 0.302. So these numbers **do not demonstrate that the lake dries**. That claim rests on the field note and villager information (dry by end of January). The pixel may sit on a shallow or vegetated margin. A sediment-and-aquatic-weed explanation is possible but untested. A next step is to sample the whole lake polygon and add a January or February scene.
-- **P008 and P011:** NDVI falls between the two seasons, which is consistent with seasonal greenness change. This is a satellite measurement only. In the field I confirmed the temple and the soil colours, not the greenness change.
-
-### 6.2 Central geometric patterns (decision needed)
-
-My records disagree:
-
-- My field notebook says the farm-like structures are **not farms** and are structures to prevent soil erosion.
-- The data table (P017) records **"square shaped farms"** and labels them agricultural encroachment, with Source = Field.
-
-**[DECIDE which is correct from what you saw on the ground, then rewrite this paragraph. Describe what you actually observed (stone or earth bunds? height? spacing? any crops?) and whether a villager told you the purpose. Until this is settled, do not publish either version as a finding.]**
-
----
+NDVI is lower in the dry-season composite at P003, P008 and P011. This indicates a difference in the sampled spectral response between the selected seasonal windows. It does not, by itself, establish the cause of the difference or prove a specific vegetation change at each site.
 
 ## 7. Field observations
 
 ### 7.1 Water
-Villagers reported seven seasonal ponds on the east side. The main lake is seasonal and dries by the end of January. Year-round supply comes from the Gomukh kund (P005, not seasonal), a government pipeline, and one tank that holds water in every season.
+
+The field record identifies Raireshwar Lake, Gomukh kund, a tank, a dead stream and reported seasonal ponds. Local accounts describe seven seasonal ponds on the eastern side and report that the main lake dries towards the end of January. These accounts have not yet been independently measured through repeated water-level or water-extent observations.
 
 ### 7.2 Soil and geology
-Seven distinct soil colours were found at a single point. The plateau top is flat, with horizontal basalt layers visible at the edge and vegetation above them.
 
-### 7.3 People and land use
-An active Lingayat/Jangam community lives on the plateau. The south route (P016) serves the nearby village as its main transport route. The plateau is lived in and used.
+Seven soil colours were noted at one location. The field notes also describe exposed horizontal basalt layers and a relatively flat plateau surface. No laboratory soil analysis or formal geological sampling is claimed.
+
+### 7.3 Settlement and access
+
+The field record documents houses and an active settlement. A south-side route was described as serving a nearby village. The route should be understood as a present-day access feature unless further historical evidence establishes otherwise.
 
 ### 7.4 Wildlife
-- **Snake** (P006): black and yellow striped, not identified to species.
-- **Possible Kondana soft-furred rat** (P002): a small brown-golden rodent with a long tail and large eyes, seen briefly leaving a burrow at about 08:30. The burrow (1 to 2 inch opening) was GPS-marked and photographed. The animal was not photographed.
 
-**Caveat:** the Kondana rat resembles the common soft-furred field rat. This is a probable sighting in habitat that fits the species, not a confirmed record. The species is already documented at other Sahyadri forts, so this is not claimed as a new discovery.
+A snake described as black and yellow was observed but not identified to species. A small rodent was reportedly seen near a burrow and tentatively associated with the Kondana soft-furred rat. The animal was not photographed, so the identification remains unconfirmed. This is not presented as a new species record.
+
 ### 7.5 Vegetation
-Two tree types hold most of the vegetation (P014), which is simpler than the satellite greenness suggested. Karvel is a probable dominant plant (my notes say "should be", so unconfirmed).And in Monsoon the platue has 300+ diffrent flowers.
 
----
+The field notes mention two dominant tree types and a possible dominant shrub. The notes also refer to high flower diversity during the monsoon, but no systematic species inventory or count was conducted. These observations should be treated as leads for a future botanical survey.
 
-## 8. Limitations
+## 8. Data quality and limitations
 
-- One field day. 14 points were visited; 6 were added later and are weaker evidence (section 4).
-- Several planned targets were not reached.
-- The notebook quantifies two seasonal composites, not three.
-- Point values are single 10 m pixels. A lake or pond is better measured as a polygon.
-- Some points were chosen from the satellite and then measured on the satellite, which makes the check circular.
-- The analysis area is a convex hull of the points, not a mapped plateau boundary.
-- Late June only. Monsoon and winter ground conditions were not seen.
-- Villager information is reported, not independently measured.
-- The Kondana rat sighting is unconfirmed.
+- The study is based on one field day and a limited number of observations.
+- Fourteen points were recorded during the visit; six additional points were added later and have weaker verification.
+- P015 is satellite-located and supported by local accounts; it was not individually field-surveyed.
+- P016 and P017 have no recorded observation time or linked field photograph in the current CSV, despite being labelled as field-source points. Their provenance should be clarified.
+- P017 has conflicting descriptions across the field notebook and point dataset. Its interpretation remains unresolved.
+- P014 shares coordinates with P003 (the lake). Confirm whether this is intentional before treating it as an independent vegetation location.
+- Some points were selected after reviewing imagery and then sampled in the same imagery. This introduces selection dependence and is not independent validation.
+- Point-level index values may not represent heterogeneous features such as lakes, ponds or settlement edges.
+- The working study extent is not an official plateau boundary.
+- Local accounts are valuable contextual evidence but have not been independently measured in this study.
+- Wildlife and plant identifications are tentative where photographs or specimens are unavailable.
+- The current quantitative analysis compares two seasonal composites, not a complete annual time series.
 
----
+## 9. Recommended next steps
 
-## 9. Next visit
+1. Revisit during the monsoon and GPS-map each reported seasonal pond.
+2. Delineate the lake as a polygon and compare its water extent across multiple dates, including January/February.
+3. Revisit P017 and resolve whether the geometric patterns are erosion-control structures, agricultural fields or another feature.
+4. Confirm the location and description of P014.
+5. Clarify the source and observation method for P016 and P017.
+6. Visit the satellite-only locations P018–P020 and record field evidence.
+7. GPS-mark the river origin if it can be safely and reliably reached.
+8. Record plant identifications with photographs and, where appropriate, expert review.
+9. Add reproducible code for any elevation statistics retained in the report.
+10. Preserve a distinction between observed facts, local accounts, satellite-derived indicators and interpretations.
 
-- Pandav caves
-- GPS-mark the river origin
-- Visit and GPS each of the seven ponds while full
-- Settle the central-patterns question on the ground
-- Visit the three satellite-only points (P018 to P020)
-- Check the Kenjalgad connection from the plateau
-- Try to photograph the rodent, not just the burrow
+## 10. Conclusion
 
----
+The pilot demonstrates the value of combining satellite reconnaissance with field verification. Satellite imagery helped identify locations and formulate questions, while field observations changed or qualified several initial interpretations.
 
-## 10. References
+The strongest outcome is not that every hypothesis was confirmed. It is that the study records where the evidence agrees, where it does not, and where additional work is necessary. The next stage should focus on resolving the known data-quality issues and collecting repeat observations rather than expanding the number of claims.
 
-- Singh, R.K. & Singh, R.J. (2025). Mapping Hill and Mountain Ecosystems in India: A Review and Framework for Ecological Production Units (EPUs). *Indian Journal of Soil Conservation*, 53(3), 195–203.
+## 11. Repository resources
+
+- [Analysis notebook](Raireshwar_study_notebook.ipynb)
+- [Point dataset](Data/Raireshwar_data_csv.csv)
+- [Seasonal metrics](Figures/Raireshwar_seasonal_metrics.csv)
+- [Spatial point layer](Figures/Raireshwar_points_all.geojson)
+- [Working analysis boundary](Figures/Raireshwar_plateau_boundary.geojson)
+
