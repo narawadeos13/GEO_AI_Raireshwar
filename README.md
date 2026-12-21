@@ -48,7 +48,7 @@ The current report classifies the 11 initial hypotheses as follows:
 
 Examples:
 
-- **Kondana soft-furred rat (*Millardia kondana*) — field lead:** a burrow was noted on the stairs on top of the plateau. During the visit, its setting and approximate size were compared with the team's understanding of published information about *M. kondana*. The 2021 small-mammal study lists the species as known from four forts in the northern Western Ghats: Sinhgad, Torna, Rajgad and Raireshwar. The burrow itself is not diagnostic, and no animal photograph, specimen or expert identification is available. The project therefore records this as a field lead for follow-up, not a confirmed species observation or a new locality record. [Bajaru et al. (2021), Journal of Threatened Taxa](https://doi.org/10.11609/jott.5710.13.2.17619-17629); [Bajaru et al. (2020), Mammalia](https://doi.org/10.1515/mammalia-2019-0056).
+- **Kondana soft-furred rat (*Millardia kondana*) — field lead:** a burrow was noted on the stairs on top of the plateau. During the visit, its setting and approximate size were compared with the team's understanding of published information about *M. kondana*. The 2021 small-mammal study lists the species as known from four forts in the northern Western Ghats: Sinhgad, Torna, Rajgad and Raireshwar. The burrow itself is not diagnostic, and no animal photograph, specimen or expert identification is available. The project therefore records this as a field lead for follow-up, not a confirmed species observation or a new locality record. [Bajaru et al. (2021), Journal of Threatened Taxa](https://doi.org/10.11609/jott.5710.13.2.17619-17629).
 - **Seasonal ponds:** villagers described seven seasonal ponds on the eastern side. A satellite-selected sample location shows a stronger post-monsoon water signal than in the dry-season composite. The individual ponds were not all surveyed, so this is supporting evidence rather than independent confirmation of the count.
 - **South-side route:** a feature initially interpreted as a possible historic route was identified during the visit as a route serving a nearby village.
 - **Plateau edge:** the hypothesised continuous fortification boundary was not supported by the field observations; the edge is described in the report as a natural basalt escarpment.
@@ -81,7 +81,7 @@ The notebook quantifies two seasonal composites. A January scene was used during
 ## Repository contents
 
 ```text
-GEO_AI_Raireshwar/
+Raireshwar_Research/
 ├── README.md
 ├── REPORT.md
 ├── Raireshwar_study_notebook.ipynb
@@ -153,7 +153,7 @@ This project provides evidence of the following research and problem-solving cap
 
 ## About this project
 
-This work began within a broader GEO-AI exploration. Technical and scope constraints led to discontinuing the larger platform concept; the Raireshwar study was retained and developed as a focused geospatial research project.
+This repository documents the Raireshwar study as a standalone geospatial field-research project. Its scope is the research investigation and supporting evidence, not a software platform.
 
 The project demonstrates a research process: form a question, inspect spatial evidence, test interpretations in the field, document uncertainty and identify what further evidence is needed.
 
