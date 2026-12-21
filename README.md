@@ -48,7 +48,7 @@ The current report classifies the 11 initial hypotheses as follows:
 
 Examples:
 
-- **Kondana soft-furred rat (*Millardia kondana*) — field lead:** a burrow was noted on the stairs on top of the plateau. During the visit, its setting and approximate size were compared with the team's understanding of published information about *M. kondana*. The 2021 small-mammal study lists the species as known from four forts in the northern Western Ghats: Sinhgad, Torna, Rajgad and Raireshwar. The burrow itself is not diagnostic, and no animal photograph, specimen or expert identification is available. The project therefore records this as a field lead for follow-up, not a confirmed species observation or a new locality record. [Bajaru et al. (2021), Journal of Threatened Taxa](https://doi.org/10.11609/jott.5710.13.2.17619-17629).
+- **Kondana soft-furred rat (*Millardia kondana*) — tentative field observation:** at P002, a small brown-golden rodent was briefly seen leaving a burrow on the stairs at the top of the plateau. The burrow opening was estimated at 1–2 inches, GPS-marked and photographed; the animal itself was not photographed. The appearance and burrow context prompted a tentative comparison with *M. kondana*. A 2021 small-mammal study lists the species from four forts in the northern Western Ghats: Sinhgad, Torna, Rajgad and Raireshwar. This is a plausible but unconfirmed field identification—not a confirmed species record or a new locality record. Follow-up should involve a mammal specialist and diagnostic evidence. [Bajaru et al. (2021), Journal of Threatened Taxa](https://doi.org/10.11609/jott.5710.13.2.17619-17629).
 - **Seasonal ponds:** villagers described seven seasonal ponds on the eastern side. A satellite-selected sample location shows a stronger post-monsoon water signal than in the dry-season composite. The individual ponds were not all surveyed, so this is supporting evidence rather than independent confirmation of the count.
 - **South-side route:** a feature initially interpreted as a possible historic route was identified during the visit as a route serving a nearby village.
 - **Plateau edge:** the hypothesised continuous fortification boundary was not supported by the field observations; the edge is described in the report as a natural basalt escarpment.
@@ -124,7 +124,7 @@ This is a pilot study, not a complete ecological inventory or a validated land-m
 - Some locations were selected after reviewing satellite imagery, so measuring those same locations in the imagery is not independent validation.
 - The working analysis area is derived from the study points and a buffer. It is not an official plateau boundary.
 - The central geometric-pattern interpretation remains unresolved.
-- The *Millardia kondana* field identification is tentative: the rodent was not photographed or examined by a mammal specialist. Raireshwar is already a published locality for the species, so this project does not claim a new locality or species record.
+- The *Millardia kondana* field identification is tentative: a rodent was briefly seen leaving a photographed, GPS-marked burrow, but the animal itself was not photographed or examined by a mammal specialist. Raireshwar is already a published locality for the species, so this project does not claim a new locality or confirmed species record.
 
 Read the limitations in [REPORT.md](REPORT.md) before reusing any result.
 
