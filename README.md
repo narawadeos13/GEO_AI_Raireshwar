@@ -4,7 +4,7 @@ A geospatial pilot study combining seasonal Sentinel-2 imagery, GIS analysis and
 
 **Research focus:** understanding how satellite-derived patterns compare with conditions observed on the ground, and documenting where the evidence supports, changes or fails to support an initial interpretation.
 
-> **Project status:** This repository contains the Raireshwar research component developed after the broader GEO-AI concept was discontinued. It is a research pilot, not a completed GEO-AI application or a comprehensive ecological assessment.
+ > **Project status:** Independent geospatial research pilot. This is not a completed GeoAI application or a comprehensive ecological assessment.
 
 ---
 
