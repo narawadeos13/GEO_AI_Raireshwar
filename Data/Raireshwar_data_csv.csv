@@ -1,6 +1,6 @@
 Fort_code,Point_ID,Time,Lat,Long,Category,Sub_category,Description,Condition,Source,Confidance,Verified,Photo
 RAI,P001,8:28,18.0413,73.72635,STR,Stairs,A old carved stairs,Poor,Field,High,Yes,RAI001.jpg
-RAI,P002,8:34,18.0413,73.72635,BIO,Mammal,Kondhana rat habitat,Fair,Field,High,Yes,RAI002.jpg
+RAI,P002,8:34,18.0413,73.72635,BIO,Mammal,Possible Millardia kondana; rodent briefly seen leaving photographed burrow; ID unconfirmed,Fair,Field,Low,Yes,RAI002.jpg
 RAI,P003,8:50,18.04334,73.72367,WAT,Seasonal_lake,Raireshwar Lake it is biggest lake on the platue,Fair,Field,High,Yes,RAI003.jpg
 RAI,P004,8:55,18.04447,73.72156,TRL,Camping point,A beautiful camping point,Good,Field,High,Yes,RAI004.jpg
 RAI,P005,9:01,18.04548,73.72024,WAT,Permanat_tank,Gomukh kund is main source of water in raireshwar,Good,Field,High,Yes,RAI005.jpg
