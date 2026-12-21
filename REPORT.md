@@ -133,7 +133,7 @@ The field record documents houses and an active settlement. A south-side route w
 
 ### 7.4 Wildlife
 
-A snake described as black and yellow was observed but not identified to species. A small rodent was reportedly seen near a burrow and tentatively associated with the Kondana soft-furred rat. The animal was not photographed, so the identification remains unconfirmed. This is not presented as a new species record.
+A snake described as black and yellow was observed but not identified to species. During the field visit, a small rodent was observed near a burrow located on the stairs on top of the plateau. The burrow location and the animal's approximate size were compared with published information on the Kondana soft-furred rat (*Millardia kondana*). This is a plausible field identification, but it remains tentative: the animal was not photographed, measured using a standard protocol, captured, or examined by a mammal specialist. The published literature already lists Raireshwar alongside Sinhgad, Torna and Rajgad as a locality for *M. kondana*; therefore, this project does not claim a new locality or a confirmed new species record. The observation should be followed up through a specialist-led survey using appropriate, non-invasive methods. [Bajaru et al. (2021), Journal of Threatened Taxa](https://doi.org/10.11609/jott.5710.13.2.17619-17629); [Bajaru et al. (2020), Mammalia](https://doi.org/10.1515/mammalia-2019-0056).
 
 ### 7.5 Vegetation
 
@@ -151,7 +151,7 @@ The field notes mention two dominant tree types and a possible dominant shrub. T
 - Point-level index values may not represent heterogeneous features such as lakes, ponds or settlement edges.
 - The working study extent is not an official plateau boundary.
 - Local accounts are valuable contextual evidence but have not been independently measured in this study.
-- Wildlife and plant identifications are tentative where photographs or specimens are unavailable.
+- Wildlife and plant identifications are tentative where photographs, diagnostic measurements or expert verification are unavailable. The *M. kondana* observation is not a confirmed identification.
 - The current quantitative analysis compares two seasonal composites, not a complete annual time series.
 
 ## 9. Recommended next steps
