@@ -4,7 +4,7 @@ A geospatial pilot study combining seasonal Sentinel-2 imagery, GIS analysis and
 
 **Research focus:** understanding how satellite-derived patterns compare with conditions observed on the ground, and documenting where the evidence supports, changes or fails to support an initial interpretation.
 
-> **Project status:** This repository contains the Raireshwar research component developed after the broader GEO-AI concept was discontinued. It is a research pilot, not a completed GEO-AI application or a comprehensive ecological assessment.
+ > **Project status:** Independent geospatial research pilot. This is not a completed GeoAI application or a comprehensive ecological assessment.
 
 ---
 
@@ -132,6 +132,23 @@ Read the limitations in [REPORT.md](REPORT.md) before reusing any result.
 The notebook and supporting files are provided for inspection and further analysis. Re-running the Earth Engine workflow may require a Google account with Earth Engine access and appropriate Python dependencies. The QGIS project may require local path repair depending on where the repository is downloaded.
 
 Suggested next steps include a monsoon revisit, GPS survey of the reported seasonal ponds, resolving the central-pattern observation, and analysing the lake as a polygon across additional dates.
+
+
+## Skills and competencies demonstrated
+
+This project provides evidence of the following research and problem-solving capabilities:
+
+- **Problem framing:** translating an initial area of curiosity into a research question and 11 testable pre-visit hypotheses.
+- **Research planning:** organising satellite reconnaissance, field observations and seasonal comparison into a defined investigation.
+- **Evidence-based reasoning:** comparing remote-sensing outputs with GPS observations, photographs and local accounts rather than treating one source as conclusive.
+- **Analytical thinking:** interpreting seasonal NDVI and NDWI patterns and recognising the limits of point-level measurements.
+- **Field research and community engagement:** collecting on-site observations and incorporating information shared by local residents.
+- **Decision-making under uncertainty:** revising, qualifying or leaving interpretations unresolved when the available evidence is insufficient.
+- **Project ownership:** independently developing the study, maintaining its working datasets and documenting its limitations.
+
+**Technical skills applied:** Remote Sensing, GIS, Spatial Analysis, Sentinel-2, Google Earth Engine, QGIS, Python, GeoPandas, pandas and Data Visualisation.
+
+**Broader areas of interest:** Strategic Research, Evidence-Based Decision-Making, Sustainable Development and Systems Thinking. These are areas of interest informed by the project, not claims of professional strategy or management experience.
 
 ## About this project
 
