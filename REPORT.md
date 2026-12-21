@@ -133,7 +133,7 @@ The field record documents houses and an active settlement. A south-side route w
 
 ### 7.4 Wildlife
 
-A snake described as black and yellow was observed but not identified to species. During the field visit, a burrow was noted on the stairs on top of the plateau. Its setting and approximate size were compared by the field team with their understanding of published information about the Kondana soft-furred rat (*Millardia kondana*). A burrow alone is not diagnostic, and the current project record does not include a photograph of the animal, a specimen, diagnostic measurements or expert identification. This should therefore be treated as a field lead for follow-up, not as a confirmed species observation. The published literature already lists Raireshwar alongside Sinhgad, Torna and Rajgad as a locality for *M. kondana*; therefore, this project does not claim a new locality or a confirmed new species record. The observation should be followed up through a specialist-led survey using appropriate, non-invasive methods. [Bajaru et al. (2021), Journal of Threatened Taxa](https://doi.org/10.11609/jott.5710.13.2.17619-17629); [Bajaru et al. (2020), Mammalia](https://doi.org/10.1515/mammalia-2019-0056).
+A snake described as black and yellow was observed but not identified to species. At P002, a small brown-golden rodent with a long tail and large eyes was briefly seen leaving a burrow at approximately 08:30. The burrow was located on the stairs at the top of the plateau; its opening was estimated at 1–2 inches, GPS-marked and photographed. The animal itself was not photographed. Its appearance and the burrow context prompted a tentative comparison with the Kondana soft-furred rat (*Millardia kondana*). This is a plausible field identification, but it remains unconfirmed: the burrow is not diagnostic, and no specimen, diagnostic measurements or mammal-specialist identification is available. A 2021 small-mammal study lists *M. kondana* from four forts in the northern Western Ghats—Sinhgad, Torna, Rajgad and Raireshwar. Raireshwar is therefore already a published locality; this project does not claim a new locality or confirmed species record. A follow-up should use specialist-led, non-invasive methods and avoid disturbing the burrow. [Bajaru et al. (2021), Journal of Threatened Taxa](https://doi.org/10.11609/jott.5710.13.2.17619-17629).
 
 ### 7.5 Vegetation
 
@@ -151,7 +151,7 @@ The field notes mention two dominant tree types and a possible dominant shrub. T
 - Point-level index values may not represent heterogeneous features such as lakes, ponds or settlement edges.
 - The working study extent is not an official plateau boundary.
 - Local accounts are valuable contextual evidence but have not been independently measured in this study.
-- Wildlife and plant identifications are tentative where photographs, diagnostic measurements or expert verification are unavailable. The *M. kondana* observation is not a confirmed identification.
+- Wildlife and plant identifications are tentative where photographs, diagnostic measurements or expert verification are unavailable. At P002, the rodent was briefly observed but not photographed; the *M. kondana* identification remains unconfirmed.
 - The current quantitative analysis compares two seasonal composites, not a complete annual time series.
 
 ## 9. Recommended next steps
