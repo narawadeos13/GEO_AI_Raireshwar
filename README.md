@@ -48,6 +48,7 @@ The current report classifies the 11 initial hypotheses as follows:
 
 Examples:
 
+- **Kondana soft-furred rat (*Millardia kondana*):** during the field visit, a small rodent was observed near a burrow on the plateau stairs. The location and approximate size appeared consistent with published descriptions of *M. kondana*. The species is documented from four forts in the northern Western Ghats—Sinhgad, Torna, Rajgad and Raireshwar—and is assessed as Critically Endangered in the cited taxonomic study. Because the animal was not photographed or examined by a mammal specialist, this project records a field observation consistent with the species, not a confirmed identification or a new locality record. [Bajaru et al. (2021), Journal of Threatened Taxa](https://doi.org/10.11609/jott.5710.13.2.17619-17629); [Bajaru et al. (2020), Mammalia](https://doi.org/10.1515/mammalia-2019-0056).
 - **Seasonal ponds:** villagers described seven seasonal ponds on the eastern side. A satellite-selected sample location shows a stronger post-monsoon water signal than in the dry-season composite. The individual ponds were not all surveyed, so this is supporting evidence rather than independent confirmation of the count.
 - **South-side route:** a feature initially interpreted as a possible historic route was identified during the visit as a route serving a nearby village.
 - **Plateau edge:** the hypothesised continuous fortification boundary was not supported by the field observations; the edge is described in the report as a natural basalt escarpment.
@@ -123,7 +124,7 @@ This is a pilot study, not a complete ecological inventory or a validated land-m
 - Some locations were selected after reviewing satellite imagery, so measuring those same locations in the imagery is not independent validation.
 - The working analysis area is derived from the study points and a buffer. It is not an official plateau boundary.
 - The central geometric-pattern interpretation remains unresolved.
-- The possible wildlife sighting is unconfirmed and is not claimed as a new species record.
+- The *Millardia kondana* field identification is tentative: the rodent was not photographed or examined by a mammal specialist. Raireshwar is already a published locality for the species, so this project does not claim a new locality or species record.
 
 Read the limitations in [REPORT.md](REPORT.md) before reusing any result.
 
